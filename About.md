@@ -1,0 +1,1 @@
+project following lesson: [Stanford C](https://www.youtube.com/watch?v=jTSvthW34GU&list=PLD28639E2FFC4B86A&index=2)
